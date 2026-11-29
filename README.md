@@ -21,7 +21,7 @@ Todo pasa en tu PC. No se sube nada a ningún servidor y no hace falta crear una
 
 1. **Descargá** el `.zip` de la última versión desde [Releases](https://github.com/Zorginta/NowPlaying/releases/latest), descomprimilo y abrí `NowPlayingBridge.exe`.
 2. Si Windows muestra **"Windows protegió su PC"**: tocá **"Más información"** y después **"Ejecutar de todas formas"**. Aparece porque el programa no está firmado digitalmente (firmar cuesta dinero), no porque tenga algo malo.
-3. Aparece un ícono verde cerca del reloj. Hacé clic derecho → **"Abrir el generador de overlays"**.
+3. Aparece un ícono rosa con barritas de ecualizador cerca del reloj (a veces dentro de la flecha ^). Hacé clic derecho → **"Abrir el generador de overlays"**.
 
 > Si el navegador pregunta por acceso a la red local, tocá **"Permitir"**.
 
@@ -88,9 +88,9 @@ Algunos antivirus (por ejemplo Avast) pueden marcar el programa por error. No es
 
 **Si tu antivirus lo bloquea:** agregá una excepción para `NowPlayingBridge.exe` (o para su carpeta) y volvé a abrirlo. Podés avisar al antivirus que es un falso positivo desde su formulario de soporte.
 
-**Verificación (versión 1.4.7):**
-- [VirusTotal](https://www.virustotal.com/gui/file/5db5e3fa050d17210dee45658ee95d237242dd6acb40584b2ec21d1a953f4c85): **0 detecciones de 70** antivirus.
-- [Hybrid Analysis](https://hybrid-analysis.com/sample/5db5e3fa050d17210dee45658ee95d237242dd6acb40584b2ec21d1a953f4c85): "No specific threat" (0 de 100), sin detecciones de ningún antivirus.
+**Verificación (versión 1.4.8):**
+- [VirusTotal](https://www.virustotal.com/gui/file/22ee458ea639c816c3a1c59abd1b155033153cce08712b9afbe3b287bbdbb817): **0 detecciones de 67** antivirus.
+- [Hybrid Analysis](https://hybrid-analysis.com/sample/22ee458ea639c816c3a1c59abd1b155033153cce08712b9afbe3b287bbdbb817): "No specific threat" (0 de 100), sin detecciones de ningún antivirus.
 
 Podés escanear tu copia vos mismo en [VirusTotal](https://www.virustotal.com) y comparar: el resultado debería ser el mismo. Si el resultado es distinto, es probable que el archivo no sea el de este repositorio: descargalo solo desde [Releases](https://github.com/Zorginta/NowPlaying/releases/latest).
 
