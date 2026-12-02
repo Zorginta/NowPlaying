@@ -1,111 +1,116 @@
 # 🎵 NowPlaying
 
-Mostrá en tu stream (o flotando en tu pantalla) la canción que estás escuchando. Funciona con Spotify, SoundCloud, YouTube Music, Apple Music, Deezer, VLC y cualquier app o navegador que muestre los controles de música de Windows.
+🇬🇧 English · [🇦🇷 Español](README.es.md)
 
-**Generador de overlays:** https://musica.zorginta.workers.dev
+Show the song you're listening to on your stream (or floating on your screen). Works with Spotify, SoundCloud, YouTube Music, Apple Music, Deezer, VLC and any app or browser that shows the Windows media controls.
 
----
-
-## ¿Cómo funciona?
-
-Son dos partes:
-
-1. **Now Playing Bridge** (el programa): corre en tu PC, lee lo que está sonando y lo ofrece solo para vos, en tu propia computadora.
-2. **El generador** (la página web): ahí elegís cómo se ve tu overlay y copiás la URL para ponerla en OBS, o lo activás como superposición en pantalla.
-
-Todo pasa en tu PC. No se sube nada a ningún servidor y no hace falta crear una cuenta.
+**Overlay generator:** https://musica.zorginta.workers.dev (it has an ES / EN switch at the top right)
 
 ---
 
-## 🚀 Instalación (3 pasos)
+## How does it work?
 
-1. **Descargá** el `.zip` de la última versión desde [Releases](https://github.com/Zorginta/NowPlaying/releases/latest), descomprimilo y abrí `NowPlayingBridge.exe`.
-2. Si Windows muestra **"Windows protegió su PC"**: tocá **"Más información"** y después **"Ejecutar de todas formas"**. Aparece porque el programa no está firmado digitalmente (firmar cuesta dinero), no porque tenga algo malo.
-3. Aparece un ícono rosa con barritas de ecualizador cerca del reloj (a veces dentro de la flecha ^). Hacé clic derecho → **"Abrir el generador de overlays"**.
+It has two parts:
 
-> Si el navegador pregunta por acceso a la red local, tocá **"Permitir"**.
+1. **Now Playing Bridge** (the program): runs on your PC, reads what's playing and offers it only to you, on your own computer.
+2. **The generator** (the web page): this is where you choose how your overlay looks and copy the URL to use in OBS, or turn it on as an on-screen overlay.
 
-Por defecto el programa se inicia solo con Windows (se puede apagar desde el menú del ícono).
-
----
-
-## ✨ Qué incluye
-
-- **11 estilos** de overlay (Compact, Standard, Classic, Card, Matte, Burbuja estilo Discord, Vinilo giratorio, Ondas, etc.).
-- **Colores automáticos** sacados de la carátula de cada canción, o colores personalizados.
-- **Fuentes** a elección: Google Fonts o cualquiera que tengas instalada en Windows.
-- **Filtro por aplicación**: incluí solo ciertas apps o excluí otras (por ejemplo `chrome.exe`, `brave.exe`).
-- **Visualizer de audio real** (opcional): barras, LED, espejo u onda. Podés elegir qué salida de audio escuchar (útil con SteelSeries Sonar o mezcladores virtuales). Si no lo activás, no consume nada.
-- **Animaciones** de entrada y salida, y opción de mostrarlo solo al cambiar de canción.
-- **Superposición en pantalla**: mostrá el overlay flotando sobre tu pantalla, sin necesitar OBS.
+Everything happens on your PC. Nothing is uploaded to any server and you don't need an account.
 
 ---
 
-## 🎥 Usarlo en OBS
+## 🚀 Installation (3 steps)
 
-1. Armá tu overlay en el generador.
-2. Copiá la **URL de tu overlay**.
-3. En OBS: **Fuentes → + → Navegador** → pegá la URL y poné el ancho y alto que indica el generador.
+1. **Download** the `.zip` of the latest version from [Releases](https://github.com/Zorginta/NowPlaying/releases/latest), unzip it and open `NowPlayingBridge.exe`.
+2. If Windows shows **"Windows protected your PC"**: click **"More info"** and then **"Run anyway"**. It appears because the program is not digitally signed (signing costs money), not because anything is wrong with it.
+3. A pink icon with equalizer bars appears near the clock (sometimes inside the ^ arrow). Right-click it → **"Open the overlay generator"**.
 
-El overlay se muestra solo cuando hay música sonando.
+> If your browser asks for local network access, click **"Allow"**.
 
----
+By default the program starts with Windows (you can turn this off from the tray icon menu).
 
-## 🖥️ Superposición en pantalla (sin OBS)
-
-En el generador, pestaña **"En pantalla"**: elegí posición, distancia a los bordes, tamaño y si querés que aparezca solo al cambiar de canción. Después tocá **"Mostrar superposición"**. También se enciende y apaga desde el menú del ícono.
-
-- Necesita **WebView2 Runtime** de Microsoft (viene con Windows 11 y con Edge en Windows 10).
-- No se ve sobre juegos en **pantalla completa exclusiva**. Usá modo ventana o ventana sin bordes.
-- Si algo se ve raro, avisá abriendo un [Issue](https://github.com/Zorginta/NowPlaying/issues).
+The program follows your Windows language (Spanish or English). To change it: right-click the icon → **"Idioma / Language"**.
 
 ---
 
-## 📋 Requisitos
+## ✨ What's included
 
-- Windows 10 (versión 1809 o más nueva) o Windows 11, 64 bits.
-- No hace falta instalar .NET: el programa ya lo trae incluido.
-
----
-
-## 🔒 Privacidad y seguridad
-
-- El programa solo escucha en tu propia PC (`127.0.0.1`), no está abierto a internet. Usa el puerto `5757` y, si está ocupado, prueba solo del `5758` al `5767`.
-- Solo responde a la página del generador, para que otras webs no puedan ver qué escuchás.
-- El visualizer solo captura audio mientras alguien lo pide y se apaga solo a los pocos segundos.
+- **11 overlay styles** (Compact, Standard, Classic, Card, Matte, Discord-style bubble, spinning vinyl, waves, and more).
+- **Automatic colors** taken from each song's cover art, or custom colors.
+- **Fonts** of your choice: Google Fonts or any font installed on Windows.
+- **App filter**: include only certain apps or exclude others (for example `chrome.exe`, `brave.exe`).
+- **Real audio visualizer** (optional): bars, LED, mirror or wave. You can choose which audio output to listen to (useful with SteelSeries Sonar or virtual mixers). If you don't turn it on, it uses nothing.
+- **Color palette** style: shows the cover's Vibrant / Muted / Dark / Light colors with their hex codes (click to copy).
+- **Animations** in and out, and an option to show it only when the song changes.
+- **On-screen overlay**: show the overlay floating over your screen, no OBS needed.
 
 ---
 
-## 🛡️ ¿Mi antivirus lo marca? (falso positivo)
+## 🎥 Using it in OBS
 
-Algunos antivirus (por ejemplo Avast) pueden marcar el programa por error. No es un virus: pasa porque el programa no está firmado digitalmente y hace cosas que, vistas de forma automática, se parecen a las de un malware: abre un servidor local, lee lo que suena en Windows, captura el audio de salida si activás el visualizer, y se inicia con Windows.
+1. Build your overlay in the generator.
+2. Copy your **overlay URL**.
+3. In OBS: **Sources → + → Browser** → paste the URL and set the width and height shown by the generator.
 
-**Qué hace y qué no hace el programa:**
-- Solo lee el título, el artista y la carátula de lo que suena, a través de los controles de música de Windows.
-- Solo responde dentro de tu propia PC (`127.0.0.1`). No envía nada a internet ni a ningún servidor.
-- El visualizer captura el audio que sale por tus parlantes, nunca el micrófono, y solo mientras está activado en el overlay.
-- Se puede salir y desactivar el inicio con Windows desde el menú del ícono, en cualquier momento.
-
-**Si tu antivirus lo bloquea:** agregá una excepción para `NowPlayingBridge.exe` (o para su carpeta) y volvé a abrirlo. Podés avisar al antivirus que es un falso positivo desde su formulario de soporte.
-
-**Verificación (versión 1.4.8):**
-- [VirusTotal](https://www.virustotal.com/gui/file/22ee458ea639c816c3a1c59abd1b155033153cce08712b9afbe3b287bbdbb817): **0 detecciones de 67** antivirus.
-- [Hybrid Analysis](https://hybrid-analysis.com/sample/22ee458ea639c816c3a1c59abd1b155033153cce08712b9afbe3b287bbdbb817): "No specific threat" (0 de 100), sin detecciones de ningún antivirus.
-
-Podés escanear tu copia vos mismo en [VirusTotal](https://www.virustotal.com) y comparar: el resultado debería ser el mismo. Si el resultado es distinto, es probable que el archivo no sea el de este repositorio: descargalo solo desde [Releases](https://github.com/Zorginta/NowPlaying/releases/latest).
+The overlay only shows when music is playing.
 
 ---
 
-## ❓ Problemas comunes
+## 🖥️ On-screen overlay (no OBS)
 
-| Problema | Solución |
+In the generator, **"On screen"** tab: choose the position, distance from the edges, size, and whether it should appear only when the song changes. Then click **"Show overlay"**. It can also be turned on and off from the tray icon menu.
+
+- Needs Microsoft's **WebView2 Runtime** (included with Windows 11 and with Edge on Windows 10).
+- It doesn't show over **exclusive fullscreen** games. Use windowed or borderless windowed mode.
+- If something looks wrong, open an [Issue](https://github.com/Zorginta/NowPlaying/issues).
+
+---
+
+## 📋 Requirements
+
+- Windows 10 (version 1809 or newer) or Windows 11, 64-bit.
+- You don't need to install .NET: the program already includes it.
+
+---
+
+## 🔒 Privacy and security
+
+- The program only listens on your own PC (`127.0.0.1`); it isn't open to the internet. It uses port `5757` and, if that's busy, tries only `5758` to `5767`.
+- It only answers to the generator page, so other websites can't see what you're listening to.
+- The visualizer only captures audio while someone asks for it and turns itself off after a few seconds.
+
+---
+
+## 🛡️ Does my antivirus flag it? (false positive)
+
+Some antivirus programs (for example Avast) may flag the program by mistake. It isn't a virus: it happens because the program isn't digitally signed and does things that, seen automatically, look like what malware does: it opens a local server, reads what's playing in Windows, captures the output audio if you turn on the visualizer, and starts with Windows.
+
+**What the program does and doesn't do:**
+- It only reads the title, artist and cover art of what's playing, through the Windows media controls.
+- It only answers inside your own PC (`127.0.0.1`). It doesn't send anything to the internet or to any server.
+- The visualizer captures the audio coming out of your speakers, never the microphone, and only while it's turned on in the overlay.
+- You can quit and turn off "Start with Windows" from the tray icon menu at any time.
+
+**If your antivirus blocks it:** add an exception for `NowPlayingBridge.exe` (or its folder) and open it again. You can tell the antivirus it's a false positive through its support form.
+
+**Verification (version 1.5.0):**
+- [VirusTotal](https://www.virustotal.com/gui/file/111683cbf8ff526623495d7d674b2ec3c2d12b4e715b1cc453bec734ac2b38cd): **0 detections out of 68** antivirus engines.
+- [Hybrid Analysis](https://hybrid-analysis.com/sample/111683cbf8ff526623495d7d674b2ec3c2d12b4e715b1cc453bec734ac2b38cd): **0 detections out of 27** antivirus engines. Its automated behavior score is 35 out of 100 ("Suspicious"): that comes from heuristics that react to things the program does on purpose (local server, audio capture for the visualizer, start with Windows), not from any antivirus detection.
+
+You can scan your own copy on [VirusTotal](https://www.virustotal.com) and compare: the result should be the same. If it's different, the file probably isn't the one from this repository: download it only from [Releases](https://github.com/Zorginta/NowPlaying/releases/latest).
+
+---
+
+## ❓ Common problems
+
+| Problem | Solution |
 |---|---|
-| El generador dice "No detecto la app" | Abrí `NowPlayingBridge.exe` y permití el acceso a la red local en el navegador. |
-| El puerto 5757 está ocupado | No hace falta hacer nada: el programa usa otro puerto libre (hasta el 5767) y el generador lo encuentra solo. |
-| Mi antivirus lo marca como virus | Es un falso positivo, mirá la sección de antivirus más arriba. |
-| El visualizer no muestra nada | Elegí en el generador la salida de audio por donde suena tu música. |
-| Aparece la música de un navegador que no quiero | Usá "Excluir estas apps" (por ejemplo `chrome.exe`). |
+| The generator says "Can’t find Now Playing Bridge" | Open `NowPlayingBridge.exe` and allow local network access in the browser. |
+| Port 5757 is busy | Nothing to do: the program uses another free port (up to 5767) and the generator finds it by itself. |
+| My antivirus flags it as a virus | It's a false positive, see the antivirus section above. |
+| The visualizer shows nothing | In the generator, choose the audio output where your music plays. |
+| Music from a browser I don't want shows up | Use "Exclude these apps" (for example `chrome.exe`). |
 
 ---
 
-Hecho con cariño por [Zorginta](https://github.com/Zorginta) 💚
+Made with love by [Zorginta](https://github.com/Zorginta) 💚
